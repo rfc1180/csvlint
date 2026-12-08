@@ -1,5 +1,8 @@
 # csvlint
 
+[![CI](https://github.com/rfc1180/csvlint/actions/workflows/ci.yml/badge.svg)](https://github.com/rfc1180/csvlint/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Fast, zero-dependency streaming CSV/TSV auditor and normalizer (Python 3.10+ stdlib only).
 
 ```text
@@ -28,6 +31,10 @@ Result: FAIL (1 error(s), 3 warning(s))
 ## Install
 
 ```bash
+# Try instantly without installing (requires uv)
+uvx --from git+https://github.com/rfc1180/csvlint.git csvlint --help
+
+# Or install permanently
 pip install git+https://github.com/rfc1180/csvlint.git
 ```
 
@@ -64,6 +71,11 @@ cat messy.csv | csvlint fix - --strip > clean.csv
 | `0` | Clean (no errors; warnings allowed unless `--strict`) |
 | `1` | One or more errors found (or file I/O failure) |
 | `2` | Warnings found in `--strict` mode (with 0 errors) |
+
+## Related
+
+- [csvsql](https://github.com/rfc1180/csvsql) — query CSV, TSV & JSONL files directly with SQLite SQL
+- [jsonlkit](https://github.com/rfc1180/jsonlkit) — streaming CLI to inspect, filter, sample & validate JSONL files
 
 ## License
 
