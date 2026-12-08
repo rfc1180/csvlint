@@ -31,3 +31,8 @@ csvlint = "csvlint.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/rfc1180/csvlint"
+Repository = "https://github.com/rfc1180/csvlint"
+Issues = "https://github.com/rfc1180/csvlint/issues"
